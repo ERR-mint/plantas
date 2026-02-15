@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herbolaria - Asistente de Plantas Medicinales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 Asistente Herbolaria</h1>
+            <p>Encuentra plantas medicinales para tus síntomas</p>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" 
+                   placeholder="Ej: insomnio o manzanilla..." autocomplete="off">
+            <button onclick="buscarPlantas()">Buscar Plantas</button>
+        </div>
+
+        <div id="resultados" class="results"></div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
